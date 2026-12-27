@@ -1,0 +1,11 @@
+# AI Search Readiness Check
+
+> A free self-check that helps a local business see whether Google and AI assistants can find and read it. Run by Eye To Ad Media, a DBA of Search Converts LLC, in Denver. It does not scan websites and guarantees no ranking or AI mention.
+
+Phone: 1-800-481-8638. Email: info@eyetoad.com.
+
+## Pages
+
+- [Check and file builders](https://aiagentforseo.com/): score, top 3 fixes, llms.txt starter, LocalBusiness JSON-LD
+- [How it works](https://aiagentforseo.com/how-it-works/): scoring, sources, who runs the site
+- [Privacy](https://aiagentforseo.com/privacy/): what the form collects and how to ask for deletion

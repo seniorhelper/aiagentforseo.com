@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clients.eyetoad.com; form-action 'self' https://clients.eyetoad.com; base-uri 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>How the AI Search Readiness Check Works</title>
+<meta name="description" content="How we score the self-check, what it cannot know, the primary sources behind each item, and who runs this site.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://aiagentforseo.com/how-it-works/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Search Readiness Check">
+<meta property="og:title" content="How the AI Search Readiness Check Works">
+<meta property="og:description" content="How we score the self-check, what it cannot know, the primary sources behind each item, and who runs this site.">
+<meta property="og:url" content="https://aiagentforseo.com/how-it-works/">
+<meta property="og:image" content="https://aiagentforseo.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/site.css?v=20261226a">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://aiagentforseo.com/#org","name":"Eye To Ad Media","legalName":"Search Converts LLC","url":"https://eyetoad.com/","telephone":"+1-800-481-8638","email":"info@eyetoad.com","address":{"@type":"PostalAddress","streetAddress":"1001 Bannock St #660","addressLocality":"Denver","addressRegion":"CO","postalCode":"80204","addressCountry":"US"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="/"><img src="/favicon.svg" alt="" width="30" height="30">AI Search Readiness Check</a><nav aria-label="Main"><a href="/">Check</a><a href="/how-it-works/">How it works</a><a href="/privacy/">Privacy</a></nav></div></header>
+<main id="main" class="wrap">
+<h1>How the check works</h1>
+<p class="lead">Plain rules, listed in full. Every claim about Google or an AI company links to its own page, checked December 2026.</p>
+<h2>What this tool can and cannot do</h2>
+<p>It cannot open your website. There is no scanner behind it. It scores your own answers in your browser. A live check is a person looking at your site, which you can request after your result.</p>
+<p>It does not know how any AI assistant picks which businesses to name. The companies do not publish a full recipe. No step here, and no file, guarantees you will appear in an answer or rank anywhere.</p>
+<h2>How scoring works</h2>
+<p>Each question has a weight. The weights add to 100. "Yes" earns the weight. "No" and "not sure" earn nothing, and a "no" ranks a bit higher on the fix list than "not sure" of the same weight.</p>
+<p>If your site is not in Google, the score cannot go above 30. If search crawlers are blocked, it cannot go above 49. Bands: 80 to 100 is "Strong basics", 50 to 79 is "Findable, with gaps", 0 to 49 is "Hard to find".</p>
+<p>The weights, bands and time estimates are our own judgment. They are not published by Google or anyone else.</p>
+<h2>The 13 checks</h2>
+<h3>1. Indexed on Google (weight 14)</h3>
+<p>Google says a page must be indexed and able to show a snippet before it can appear in AI Overviews or AI Mode.</p>
+<p class="small">Documented by Google. The site: search may not list every page. Usual time, our rough estimate: 1 to 4 hours of work, then days to weeks for Google to react.<br>Sources: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>, <a href="https://developers.google.com/search/docs/essentials/technical" rel="noopener">Google Search Central: technical requirements</a>, <a href="https://developers.google.com/search/docs/monitor-debug/search-operators/all-search-site" rel="noopener">Google Search Central: the site: search operator</a>. Checked December 2026.</p>
+<h3>2. AI search crawlers allowed (weight 12)</h3>
+<p>OpenAI, Anthropic and Perplexity each tell site owners to control their search crawlers with robots.txt. Blocking them can keep your site out of their search results or reduce how often it shows. Training crawlers (GPTBot, ClaudeBot, Google-Extended) are a separate choice.</p>
+<p class="small">Documented by each company. A firewall or host setting can also block bots, so check that too. Usual time, our rough estimate: 15 to 60 minutes.<br>Sources: <a href="https://developers.openai.com/api/docs/bots" rel="noopener">OpenAI: crawler documentation</a>, <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" rel="noopener">Anthropic: crawler documentation</a>, <a href="https://docs.perplexity.ai/guides/bots" rel="noopener">Perplexity: crawler documentation</a>, <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" rel="noopener">Google: common crawlers, including Google-Extended</a>, <a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">Google Search Central: introduction to robots.txt</a>. Checked December 2026.</p>
+<h3>3. Google Business Profile complete (weight 10)</h3>
+<p>Google says businesses with complete and accurate information are more likely to show in local results, and its AI guide says profiles can help you show in AI answers.</p>
+<p class="small">Documented by Google. It does not promise a position. Usual time, our rough estimate: 1 to 2 hours, plus verification time.<br>Sources: <a href="https://support.google.com/business/answer/7091" rel="noopener">Google Business Profile Help: how local results are ranked</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>. Checked December 2026.</p>
+<h3>4. Name, address, phone match (weight 8)</h3>
+<p>Google's rules say your profile name should match your real-world name as used on your website. Matching address and phone too is our advice: mixed details confuse people and machines.</p>
+<p class="small">The name rule is Google's. The rest is our advice. Usual time, our rough estimate: 30 minutes on your own pages; longer for old directory listings.<br>Sources: <a href="https://support.google.com/business/answer/3038177" rel="noopener">Google Business Profile Help: guidelines for representing your business</a>. Checked December 2026.</p>
+<h3>5. Recent reviews, answered (weight 8)</h3>
+<p>Google says more reviews and positive ratings can help local ranking, and that replying shows you value feedback. Never pay for or fake a review.</p>
+<p class="small">Documented by Google for local results. The 3 month window is our rule of thumb. Usual time, our rough estimate: 15 minutes a week, ongoing.<br>Sources: <a href="https://support.google.com/business/answer/7091" rel="noopener">Google Business Profile Help: how local results are ranked</a>. Checked December 2026.</p>
+<h3>6. One page per main service (weight 8)</h3>
+<p>A clear page per service helps a customer find the exact answer. Only do this for real services: Google warns against making many near-copy pages to catch every search.</p>
+<p class="small">Our advice. Google's warning about mass pages is documented. Usual time, our rough estimate: 2 to 4 hours per page.<br>Sources: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>, <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Google Search Central: helpful, people-first content</a>. Checked December 2026.</p>
+<h3>7. Answers come first (weight 7)</h3>
+<p>Visitors decide fast. Google says you do not need to write in a special way for AI, so write this for people.</p>
+<p class="small">Our advice for readers. Not a Google or AI assistant requirement. Usual time, our rough estimate: 20 to 40 minutes per page.<br>Sources: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>, <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Google Search Central: helpful, people-first content</a>. Checked December 2026.</p>
+<h3>8. Google AI features turned on (weight 7)</h3>
+<p>Google says a site that is excluded there will not appear in AI Overviews or AI Mode. No Search Console yet? Set it up, and pick &quot;not sure&quot; here.</p>
+<p class="small">Documented by Google. Usual time, our rough estimate: 5 minutes if Search Console is set up, about 30 if not.<br>Sources: <a href="https://support.google.com/webmasters/answer/16908024" rel="noopener">Search Console Help: the Search generative AI control</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>. Checked December 2026.</p>
+<h3>9. LocalBusiness structured data (weight 7)</h3>
+<p>It states your name, address and phone in a form software can read. Google says it is not required for AI features and does not guarantee any result, but it is still good SEO.</p>
+<p class="small">Documented by Google, including the limits. Usual time, our rough estimate: 30 to 60 minutes.<br>Sources: <a href="https://developers.google.com/search/docs/appearance/structured-data/local-business" rel="noopener">Google Search Central: LocalBusiness structured data</a>, <a href="https://schema.org/LocalBusiness" rel="noopener">schema.org: LocalBusiness</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>. Checked December 2026.</p>
+<h3>10. Fast on a phone (weight 7)</h3>
+<p>Slow pages lose visitors. Google recommends good Core Web Vitals and says they line up with what its ranking systems reward.</p>
+<p class="small">Documented by Google for Search. Usual time, our rough estimate: 2 hours to several days, depending on the site.<br>Sources: <a href="https://developers.google.com/search/docs/appearance/core-web-vitals" rel="noopener">Google Search Central: Core Web Vitals</a>. Checked December 2026.</p>
+<h3>11. Prices or ranges shown (weight 6)</h3>
+<p>Price is one of the first things people ask. If your site does not answer, they look elsewhere. Only publish numbers you will honor.</p>
+<p class="small">Our advice. No Google or AI company says prices are required. Usual time, our rough estimate: 1 to 2 hours.<br>Sources: <a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Google Search Central: helpful, people-first content</a>. Checked December 2026.</p>
+<h3>12. Your own experience on show (weight 5)</h3>
+<p>Google says unique, useful content will likely influence your showing in its AI features in the long run more than the other suggestions in its guide.</p>
+<p class="small">Documented by Google. Usual time, our rough estimate: 1 to 3 hours per page.<br>Sources: <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>. Checked December 2026.</p>
+<h3>13. llms.txt file (weight 1)</h3>
+<p>It is a proposed format, not a standard. Google says Search ignores it. The AI crawler pages we checked do not say their crawlers use it. Cheap to add, so worth little here.</p>
+<p class="small">A public proposal. No promise of any effect. Usual time, our rough estimate: 15 minutes.<br>Sources: <a href="https://llmstxt.org/" rel="noopener">llmstxt.org: the llms.txt proposal</a>, <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">Google Search Central: optimizing for generative AI features</a>. Checked December 2026.</p>
+<h2 id="crawlers">Search crawlers and training crawlers are different</h2>
+<p>Blocking a training crawler is a business choice. Blocking a search crawler can hide you from search answers. As published, checked December 2026:</p>
+<ul>
+<li>OpenAI: OAI-SearchBot is for search in ChatGPT. GPTBot is for model training. ChatGPT-User fetches pages when a person asks, and robots.txt rules may not apply to it. <a href="https://developers.openai.com/api/docs/bots" rel="noopener">OpenAI: crawler documentation</a>.</li>
+<li>Anthropic: Claude-SearchBot is for search results. Claude-User fetches pages for a person's question. ClaudeBot collects content for training. <a href="https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler" rel="noopener">Anthropic: crawler documentation</a>.</li>
+<li>Perplexity: PerplexityBot is for its search results. Perplexity-User acts on a person's request and generally ignores robots.txt. <a href="https://docs.perplexity.ai/guides/bots" rel="noopener">Perplexity: crawler documentation</a>.</li>
+<li>Google: Search uses Googlebot. Google-Extended is a robots.txt name that controls certain AI uses of your content and is not a separate crawler. <a href="https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers" rel="noopener">Google: common crawlers, including Google-Extended</a>.</li>
+</ul>
+<h2>Who runs this site</h2>
+<p>Eye To Ad Media, a DBA of Search Converts LLC, is a Denver SEO agency at 1001 Bannock St #660, Denver, CO 80204, running since 2012. It is BBB accredited with an A+ rating. See <a href="https://eyetoad.com/" rel="noopener">eyetoad.com</a>.</p>
+<p>We sell SEO services. This tool is free, and if you send the form, we will reply about your check. You do not have to hire us.</p>
+<p><a class="btn" href="/">Take the check</a></p>
+</main>
+<footer><div class="wrap">
+<p>This site is run by Eye To Ad Media, a DBA of Search Converts LLC, a Denver SEO agency. We sell SEO services, and we may earn money if you hire us.</p>
+<p>1001 Bannock St #660, Denver, CO 80204. <a href="tel:+18004818638">1-800-481-8638</a>. <a href="mailto:info@eyetoad.com">info@eyetoad.com</a></p>
+<p><a href="/how-it-works/">Sources and method</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="https://eyetoad.com/" rel="noopener">eyetoad.com</a></p>
+<p>&copy; 2026 Search Converts LLC. Product names belong to their owners. No company named here endorses this site.</p>
+</div></footer>
+</body>
+</html>
